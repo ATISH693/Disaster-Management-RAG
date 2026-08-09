@@ -1,0 +1,7 @@
+# Virtual environments
+newenv/
+
+# Environment variables / secrets
+.env
+
+models/

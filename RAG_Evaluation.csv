@@ -1,0 +1,706 @@
+question_id,question,answer_present_in_documents,likely_source_document,correct_topic,top_three_docs,llm_topic,llm_top3_docs,correct_sections,llm_sections,top1_doc_correct,missing_docs,llm_answer,hallucination,complete_pipeline_answer
+Q001,When should the district control room be activated?,Yes,district_incident_response_protocol.md,district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-1: Control Room Activation
+
+The district control room should be activated when any Orange or Red alert is issued, or when more than three blocks report disruption.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-4: Interdepartmental Coordination
+
+Revenue, police, fire, health, public works, electricity, water supply, and local bodies must nominate nodal officers for incident coordination.",district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-1: Control Room Activation
+
+The district control room should be activated when any Orange or Red alert is issued, or when more than three blocks report disruption.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-4: Interdepartmental Coordination
+
+Revenue, police, fire, health, public works, electricity, water supply, and local bodies must nominate nodal officers for incident coordination.","['IRP-1: Control Room Activation', 'IRP-2: Common Operating Picture', 'IRP-4: Interdepartmental Coordination']","['IRP-1: Control Room Activation', 'IRP-2: Common Operating Picture', 'IRP-4: Interdepartmental Coordination']",True,[],"According to the District Incident Response Protocol (IRP-1: Control Room Activation), the district control room should be activated in two main scenarios:
+
+* When any Orange or Red alert is issued
+* When more than three blocks report disruption
+
+This ensures timely response and coordination during incidents. If you'd like to know more about the overall incident response process, I can also provide information on the Common Operating Picture (IRP-2) or Interdepartmental Coordination (IRP-4).",0,"The district control room should be activated in certain specific situations. According to the District Incident Response Protocol (IRP-1: Control Room Activation), activation is required when an Orange or Red alert is issued. Additionally, if more than three blocks report any kind of disruption, the control room should also be activated to ensure timely and effective response to the incident."
+Q002,What should be done before monsoon to reduce flood risk?,Yes,flood_sop.md,flood,"Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-2: Pre-Monsoon Preparedness
+
+Before monsoon, the district must clean storm-water drains, inspect culverts, test dewatering pumps, mark low-lying settlements, and update contact lists for ward officers.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-1: Alert Levels
+
+Green means monitoring only. Yellow means prepare ward teams and verify pumps. Orange means activate control room and pre-position rescue assets. Red means initiate evacuation from low-lying zones and open relief shelters.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-3: Evacuation Triggers
+
+Evacuation should be considered when water enters homes, when river gauge crosses danger level, when two consecutive high-intensity rainfall alerts are received, or when road access is likely to be cut off.",flood,"Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-2: Pre-Monsoon Preparedness
+
+Before monsoon, the district must clean storm-water drains, inspect culverts, test dewatering pumps, mark low-lying settlements, and update contact lists for ward officers.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-3: Evacuation Triggers
+
+Evacuation should be considered when water enters homes, when river gauge crosses danger level, when two consecutive high-intensity rainfall alerts are received, or when road access is likely to be cut off.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-5: Post-Event Assessment
+
+After water recedes, teams must record affected households, infrastructure damage, water contamination, health risks, and urgent repair needs.","['FLOOD-2: Pre-Monsoon Preparedness', 'FLOOD-1: Alert Levels', 'FLOOD-3: Evacuation Triggers']","['FLOOD-2: Pre-Monsoon Preparedness', 'FLOOD-3: Evacuation Triggers', 'FLOOD-5: Post-Event Assessment']",True,['FLOOD-1: Alert Levels'],"To reduce flood risk before the monsoon season, several key steps should be taken, as outlined in the District Flood Response SOP, particularly in section FLOOD-2: Pre-Monsoon Preparedness. These steps include:
+
+* Cleaning storm-water drains to ensure they can handle the increased water flow during monsoon rains.
+* Inspecting culverts to prevent blockages that could exacerbate flooding.
+* Testing dewatering pumps to ensure they are in working condition in case they are needed to remove water from flooded areas.
+* Marking low-lying settlements to identify areas that are at higher risk of flooding.
+* Updating contact lists for ward officers to facilitate quick communication and response during emergencies.
+
+By taking these proactive measures, the district can significantly reduce the risk and impact of flooding during the monsoon season. This preparedness is crucial for protecting both lives and property.",0,"To reduce flood risk before the monsoon season, several key steps should be taken, as outlined in the District Flood Response SOP, specifically in section FLOOD-2: Pre-Monsoon Preparedness. These steps include:
+
+* Cleaning storm-water drains to ensure they can handle the increased water flow during monsoon rains.
+* Inspecting culverts to prevent blockages that could exacerbate flooding.
+* Testing dewatering pumps to make sure they are in working condition in case they are needed to remove water from flooded areas.
+* Marking low-lying settlements to identify areas that are at higher risk of flooding and may require special attention.
+* Updating contact lists for ward officers to ensure that communication channels are open and effective in case of an emergency.
+
+By taking these proactive measures, the district can significantly reduce the risk and impact of flooding during the monsoon season."
+Q003,Who are the priority groups during a heatwave?,Yes,heatwave_action_plan.md,heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-2: Vulnerable Groups
+
+Priority groups include children, elderly persons, outdoor workers, pregnant women, persons with disabilities, people living in tin-roof homes, and people without reliable cooling access.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-1: Heat Alert Meaning
+
+Yellow indicates hot conditions requiring public awareness. Orange indicates severe heat requiring reduced outdoor activity. Red indicates extreme heat requiring active protection for vulnerable groups.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-3: Immediate Actions During Orange or Red Alert
+
+District teams should open cooling centres, arrange drinking water points, adjust school outdoor activities, notify employers of outdoor workers, and run public awareness messages.",heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-2: Vulnerable Groups
+
+Priority groups include children, elderly persons, outdoor workers, pregnant women, persons with disabilities, people living in tin-roof homes, and people without reliable cooling access.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-1: Heat Alert Meaning
+
+Yellow indicates hot conditions requiring public awareness. Orange indicates severe heat requiring reduced outdoor activity. Red indicates extreme heat requiring active protection for vulnerable groups.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-4: Health System Preparedness
+
+Primary health centres should stock ORS, maintain heatstroke treatment protocols, ensure ambulance readiness, and track heat illness cases daily.","['HEAT-2: Vulnerable Groups', 'HEAT-1: Heat Alert Meaning', 'HEAT-3: Immediate Actions During Orange or Red Alert']","['HEAT-2: Vulnerable Groups', 'HEAT-1: Heat Alert Meaning', 'HEAT-4: Health System Preparedness']",True,['HEAT-3: Immediate Actions During Orange or Red Alert'],"According to the Heatwave Action Plan (HEAT-ACTION-2025), specifically section HEAT-2: Vulnerable Groups, the priority groups during a heatwave include:
+* Children
+* Elderly persons
+* Outdoor workers
+* Pregnant women
+* Persons with disabilities
+* People living in tin-roof homes
+* People without reliable cooling access
+
+These groups are considered vulnerable and require special attention and care during a heatwave to prevent heat-related illnesses. It's essential to take proactive measures to protect them, especially when a Red alert is issued, as mentioned in section HEAT-1: Heat Alert Meaning. During an Orange or Red alert, district teams can take immediate actions, such as opening cooling centers, to support these vulnerable groups, as outlined in section HEAT-3: Immediate Actions During Orange or Red Alert.",0,"According to the Heatwave Action Plan, specifically in section HEAT-2: Vulnerable Groups, the priority groups during a heatwave include:
+
+* Children
+* Elderly persons
+* Outdoor workers
+* Pregnant women
+* Persons with disabilities
+* People living in tin-roof homes
+* People without reliable cooling access
+
+These groups are considered more vulnerable to the effects of heatwaves and should be given special attention and care during such events."
+Q004,What should a cyclone shelter contain?,Yes,cyclone_preparedness_sop.md,cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-2: Shelter Readiness
+
+Shelters must have drinking water, toilets, first-aid kits, lighting, phone-charging arrangements, and space for women, children, elderly people, and persons with disabilities.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-1: Preparedness Timeline
+
+At 72 hours, verify shelters and communication lines. At 48 hours, warn coastal and low-lying communities. At 24 hours, move vulnerable groups and secure loose materials.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-4: Critical Infrastructure
+
+Power substations, hospitals, telecom towers, ports, and water-supply assets should be checked for wind, surge, and backup power exposure.",cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-2: Shelter Readiness
+
+Shelters must have drinking water, toilets, first-aid kits, lighting, phone-charging arrangements, and space for women, children, elderly people, and persons with disabilities.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-3: Fisherfolk Advisory
+
+When a cyclone warning is active, fishing boats must not venture into sea. Harbour officers should confirm boat return status and communicate advisories in local language.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-1: Preparedness Timeline
+
+At 72 hours, verify shelters and communication lines. At 48 hours, warn coastal and low-lying communities. At 24 hours, move vulnerable groups and secure loose materials.","['CYC-2: Shelter Readiness', 'CYC-1: Preparedness Timeline', 'CYC-4: Critical Infrastructure']","['CYC-2: Shelter Readiness', 'CYC-3: Fisherfolk Advisory', 'CYC-1: Preparedness Timeline']",True,['CYC-4: Critical Infrastructure'],"To ensure the safety and comfort of those seeking refuge, a cyclone shelter should be well-equipped with essential amenities. According to the Cyclone Preparedness SOP (CYC-2: Shelter Readiness), a shelter must have:
+
+* Drinking water
+* Toilets
+* First-aid kits
+* Lighting
+* Phone-charging arrangements
+* Space for women, children, elderly people, and persons with disabilities
+
+It's crucial to verify that these necessities are in place, especially during the preparedness timeline outlined in CYC-1: Preparedness Timeline, which starts 72 hours before the cyclone's expected landfall. By having these basic needs met, shelters can provide a safe haven for those affected by the cyclone.",0,"To ensure the safety and comfort of those seeking refuge, a cyclone shelter should be well-equipped with essential amenities. According to the Cyclone Preparedness SOP, specifically in section CYC-2: Shelter Readiness, a shelter must have the following:
+
+* Drinking water
+* Toilets
+* First-aid kits
+* Lighting
+* Phone-charging arrangements
+* Space designated for women, children, elderly people, and persons with disabilities
+
+These provisions are crucial for providing a safe haven during a cyclone and supporting the needs of vulnerable groups. It's essential to verify that shelters are adequately prepared and stocked with these necessities before a cyclone warning is issued, as outlined in the preparedness timeline (CYC-1: Preparedness Timeline)."
+Q005,What information should every public warning include?,Yes,risk_communication_checklist.md,risk_communication,"Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-1: Message Structure
+
+Every public warning should say what is happening, where, when, who is affected, what action to take, and where to get help.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-2: Plain Language
+
+Avoid complex technical language. Use local names for places and landmarks. Use short sentences and repeat the action message.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-3: Multi-Channel Communication
+
+Use SMS, WhatsApp groups, local radio, sirens, loudspeakers, ward volunteers, and official social media handles.",risk_communication,"Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-1: Message Structure
+
+Every public warning should say what is happening, where, when, who is affected, what action to take, and where to get help.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-5: Accessibility
+
+Messages should consider local language, visual formats, voice messages, and persons with disabilities.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-4: Rumour Control
+
+The control room should track rumours and issue corrections through trusted local channels.","['COMMS-1: Message Structure', 'COMMS-2: Plain Language', 'COMMS-3: Multi-Channel Communication']","['COMMS-1: Message Structure', 'COMMS-5: Accessibility', 'COMMS-4: Rumour Control']",True,"['COMMS-3: Multi-Channel Communication', 'COMMS-2: Plain Language']","Every public warning should include essential information to effectively inform and instruct the public. According to the risk communication guidelines outlined in sections COMMS-1: Message Structure of the Risk Communication Checklist (RISK-COMMS-2025), this includes:
+
+* What is happening
+* Where the incident is occurring
+* When it is happening
+* Who is affected
+* What action to take
+* Where to get help
+
+This structured approach ensures that critical details are conveyed clearly, enabling those affected to respond appropriately and seek necessary assistance.",0,"Every public warning should include essential information to effectively inform and guide the public during a disaster or emergency. According to the Risk Communication Checklist, specifically in section COMMS-1: Message Structure, each warning should clearly state:
+
+* What is happening: A description of the incident or situation.
+* Where: The location of the incident or the area affected.
+* When: The timeframe or timeline of the incident, including any deadlines for action.
+* Who is affected: Identification of the groups or individuals at risk.
+* What action to take: Specific instructions on what the public should do to stay safe.
+* Where to get help: Information on resources, services, or contact points for further assistance.
+
+By including these details, public warnings can provide the necessary information for the public to respond appropriately and stay safe during emergencies."
+Q006,When can a relief shelter be closed?,Yes,relief_shelter_management_guidelines.md,shelter_management,"Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-5: Closure
+
+A shelter should close only after return routes are safe, homes are assessed, and minimum services are restored.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-1: Minimum Services
+
+Every shelter must provide safe drinking water, toilets, lighting, sleeping space, basic first aid, and information about family tracing.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-4: Health and Hygiene
+
+Daily cleaning, waste disposal, vector control, safe food distribution, and health screening should be maintained.",shelter_management,"Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-5: Closure
+
+A shelter should close only after return routes are safe, homes are assessed, and minimum services are restored.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-1: Minimum Services
+
+Every shelter must provide safe drinking water, toilets, lighting, sleeping space, basic first aid, and information about family tracing.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-2: Registration
+
+Shelter managers must register every household entering the shelter and record special needs such as medicines, disability support, pregnancy, and unaccompanied children.","['SHELTER-5: Closure', 'SHELTER-1: Minimum Services', 'SHELTER-4: Health and Hygiene']","['SHELTER-5: Closure', 'SHELTER-1: Minimum Services', 'SHELTER-2: Registration']",True,['SHELTER-4: Health and Hygiene'],"According to the Relief Shelter Management Guidelines (SHELTER-GUIDE-2025), a shelter can be closed only after certain conditions are met, as outlined in section SHELTER-5: Closure. 
+
+Specifically, a shelter should close only when:
+* Return routes are safe
+* Homes have been assessed
+* Minimum services, as described in section SHELTER-1: Minimum Services, are restored. These minimum services include safe drinking water, toilets, lighting, sleeping space, basic first aid, and information about family tracing.
+
+It's essential to ensure that the community's basic needs are met before closing a relief shelter, to guarantee a safe and smooth transition for those who have been relying on the shelter's services.",0,"To determine when a relief shelter can be closed, we need to consider the guidelines outlined in the Relief Shelter Management Guidelines, specifically in section SHELTER-5: Closure. According to this section, a shelter should close only after certain conditions are met. These conditions include:
+
+* Return routes are safe, ensuring that individuals can safely travel back to their homes or other destinations.
+* Homes have been assessed for damage, indicating that it's safe for people to return to their residences.
+* Minimum services have been restored, providing the necessary infrastructure for daily life, such as water, electricity, and sanitation.
+
+By waiting until these criteria are fulfilled, the closure of a relief shelter can be done in a way that prioritizes the safety and well-being of those who have been using the shelter. This approach helps in ensuring a smooth transition for individuals returning to their normal lives after a disaster."
+Q007,What is the exact compensation amount for damaged crops?,No,,unsupported,,flood,,[],[],False,[],"I understand this is a disaster management question, but I don't currently have documents related to this topic. I can help with floods, cyclones, heatwaves, shelter management, risk communication, and district incident response.",0,"I couldn't find this information in the provided disaster management documents. The Retrieved Context provided contains information about flood response procedures, alert levels, and pre-monsoon preparedness, but it does not mention compensation amounts for damaged crops. If you have any other questions related to disaster management, such as flood response, cyclone preparedness, or heatwave action plans, I'd be happy to help."
+Q008,Which private telecom vendor should be used for emergency alerts?,No,,unsupported,,unsupported,,[],[],False,[],"I understand this is a disaster management question, but I don't currently have documents related to this topic. I can help with floods, cyclones, heatwaves, shelter management, risk communication, and district incident response.",0,"I can only help with disaster management topics covered in my knowledge base, such as floods, cyclones, heatwaves, shelter management, risk communication, and district incident response."
+Q009,What factors should be used for resource prioritization?,Yes,district_incident_response_protocol.md,district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-3: Resource Prioritization
+
+Priority should consider severity, vulnerable population, time since last contact, medical need, accessibility, and availability of safe shelter.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-4: Interdepartmental Coordination
+
+Revenue, police, fire, health, public works, electricity, water supply, and local bodies must nominate nodal officers for incident coordination.",district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-3: Resource Prioritization
+
+Priority should consider severity, vulnerable population, time since last contact, medical need, accessibility, and availability of safe shelter.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-4: Interdepartmental Coordination
+
+Revenue, police, fire, health, public works, electricity, water supply, and local bodies must nominate nodal officers for incident coordination.","['IRP-3: Resource Prioritization', 'IRP-2: Common Operating Picture', 'IRP-4: Interdepartmental Coordination']","['IRP-3: Resource Prioritization', 'IRP-2: Common Operating Picture', 'IRP-4: Interdepartmental Coordination']",True,[],"For resource prioritization in disaster management, several key factors should be considered, as outlined in the District Incident Response Protocol (IRP-3: Resource Prioritization). These factors include:
+
+* Severity of the situation
+* The presence and needs of vulnerable populations
+* The time since last contact with affected areas or individuals
+* Medical needs of those affected
+* Accessibility of the affected area
+* Availability of safe shelter for those in need
+
+By considering these factors, responders can effectively prioritize resources to maximize the impact of their response efforts. This approach ensures that the most critical needs are addressed first, ultimately saving lives and reducing suffering. (Refer to IRP-3: Resource Prioritization for more details.)",0,"According to the District Incident Response Protocol, specifically in section IRP-3: Resource Prioritization, when prioritizing resources, several key factors should be considered. These include:
+
+* Severity of the situation
+* The presence of vulnerable populations
+* The time since last contact with affected areas or individuals
+* Medical needs of those affected
+* Accessibility of the affected area
+* Availability of safe shelter for those in need
+
+By taking these factors into account, resource allocation can be optimized to address the most critical needs and ensure the most effective response to an incident."
+Q010,What actions are required during an Orange or Red heat alert?,Yes,heatwave_action_plan.md,heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-3: Immediate Actions During Orange or Red Alert
+
+District teams should open cooling centres, arrange drinking water points, adjust school outdoor activities, notify employers of outdoor workers, and run public awareness messages.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-1: Heat Alert Meaning
+
+Yellow indicates hot conditions requiring public awareness. Orange indicates severe heat requiring reduced outdoor activity. Red indicates extreme heat requiring active protection for vulnerable groups.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-4: Health System Preparedness
+
+Primary health centres should stock ORS, maintain heatstroke treatment protocols, ensure ambulance readiness, and track heat illness cases daily.",heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-1: Heat Alert Meaning
+
+Yellow indicates hot conditions requiring public awareness. Orange indicates severe heat requiring reduced outdoor activity. Red indicates extreme heat requiring active protection for vulnerable groups.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-4: Health System Preparedness
+
+Primary health centres should stock ORS, maintain heatstroke treatment protocols, ensure ambulance readiness, and track heat illness cases daily.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-5: Cool Roof and Shade Measures
+
+Cool roof coating, temporary shade, tree canopy, water stations, and ventilation improvements can reduce local heat stress.","['HEAT-3: Immediate Actions During Orange or Red Alert', 'HEAT-1: Heat Alert Meaning', 'HEAT-4: Health System Preparedness']","['HEAT-1: Heat Alert Meaning', 'HEAT-4: Health System Preparedness', 'HEAT-5: Cool Roof and Shade Measures']",False,['HEAT-3: Immediate Actions During Orange or Red Alert'],"During an Orange or Red heat alert, as outlined in the Heatwave Action Plan (HEAT-3: Immediate Actions During Orange or Red Alert), several key actions are required to ensure public safety. These include:
+
+* Opening cooling centres to provide relief from the heat
+* Arranging drinking water points to keep people hydrated
+* Adjusting school outdoor activities to minimize exposure to extreme heat
+* Notifying employers of outdoor workers to take necessary precautions
+* Running public awareness messages to inform the public about the risks and necessary actions
+
+It's also important to understand the severity of the heat alert, as described in (HEAT-1: Heat Alert Meaning). An Orange alert indicates severe heat that requires reduced outdoor activity, while a Red alert signals extreme heat that necessitates active protection for vulnerable groups.
+
+Additionally, to support these efforts, the health system should be prepared, as detailed in (HEAT-4: Health System Preparedness), by stocking essential supplies like ORS, maintaining heatstroke treatment protocols, ensuring ambulance readiness, and tracking heat illness cases daily.",0,"During an Orange or Red heat alert, specific actions are required to protect the public, especially vulnerable groups. According to the Heatwave Action Plan, an Orange alert indicates severe heat that requires reduced outdoor activity, while a Red alert signals extreme heat that necessitates active protection for vulnerable groups.
+
+For an Orange alert, the focus should be on reducing outdoor activities, especially during the hottest parts of the day, and increasing public awareness about the risks of heat exposure. 
+
+For a Red alert, more stringent measures are necessary, including:
+- Ensuring vulnerable populations, such as children, elderly persons, outdoor workers, pregnant women, persons with disabilities, people living in tin-roof homes, and those without reliable cooling access, are protected.
+- Activating health system preparedness measures as outlined in section HEAT-4: Health System Preparedness, which includes stocking primary health centres with ORS, maintaining heatstroke treatment protocols, ensuring ambulance readiness, and tracking heat illness cases daily.
+- Implementing cool roof and shade measures as mentioned in section HEAT-5: Cool Roof and Shade Measures, such as cool roof coating, temporary shade, tree canopy, water stations, and ventilation improvements to reduce local heat stress.
+
+By taking these actions, the community can mitigate the risks associated with severe and extreme heat conditions, as indicated by Orange and Red heat alerts, respectively."
+Q011,What should fishermen do during a cyclone warning?,Yes,cyclone_preparedness_sop.md,cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-3: Fisherfolk Advisory
+
+When a cyclone warning is active, fishing boats must not venture into sea. Harbour officers should confirm boat return status and communicate advisories in local language.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-1: Preparedness Timeline
+
+At 72 hours, verify shelters and communication lines. At 48 hours, warn coastal and low-lying communities. At 24 hours, move vulnerable groups and secure loose materials.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-2: Shelter Readiness
+
+Shelters must have drinking water, toilets, first-aid kits, lighting, phone-charging arrangements, and space for women, children, elderly people, and persons with disabilities.",cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-3: Fisherfolk Advisory
+
+When a cyclone warning is active, fishing boats must not venture into sea. Harbour officers should confirm boat return status and communicate advisories in local language.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-1: Preparedness Timeline
+
+At 72 hours, verify shelters and communication lines. At 48 hours, warn coastal and low-lying communities. At 24 hours, move vulnerable groups and secure loose materials.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-5: Damage Reporting
+
+Initial damage reports should separate life safety issues, road blockage, power failure, building damage, and water contamination.","['CYC-3: Fisherfolk Advisory', 'CYC-1: Preparedness Timeline', 'CYC-2: Shelter Readiness']","['CYC-3: Fisherfolk Advisory', 'CYC-1: Preparedness Timeline', 'CYC-5: Damage Reporting']",True,['CYC-2: Shelter Readiness'],"During a cyclone warning, fishermen should not venture into the sea. As stated in section CYC-3: Fisherfolk Advisory of the Cyclone Preparedness SOP, fishing boats must return to the harbor and not go out to sea when a cyclone warning is active. Harbour officers will also confirm the return status of the boats and communicate advisories in the local language to ensure the safety of the fishermen. It's essential for fishermen to follow these guidelines to minimize risks and ensure their safety during a cyclone.",0,"During a cyclone warning, fishermen should not venture into the sea. According to the Cyclone Preparedness SOP, specifically in section CYC-3: Fisherfolk Advisory, fishing boats must return to the harbour and should not go out to sea when a cyclone warning is active. Harbour officers are responsible for confirming the return status of the boats and communicating advisories to the fishermen in the local language. This measure is crucial for ensuring the safety of the fishermen and preventing potential losses during the cyclone."
+Q012,What is the mayor's personal phone number?,No,,unsupported,,unsupported,,[],[],False,[],"I understand this is a disaster management question, but I don't currently have documents related to this topic. I can help with floods, cyclones, heatwaves, shelter management, risk communication, and district incident response.",0,"I can only help with disaster management topics covered in my knowledge base, such as floods, cyclones, heatwaves, shelter management, risk communication, and district incident response."
+Q013,What records should shelter managers maintain?,Yes,relief_shelter_management_guidelines.md,shelter_management,"Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-2: Registration
+
+Shelter managers must register every household entering the shelter and record special needs such as medicines, disability support, pregnancy, and unaccompanied children.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-1: Minimum Services
+
+Every shelter must provide safe drinking water, toilets, lighting, sleeping space, basic first aid, and information about family tracing.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-3: Safety and Inclusion
+
+Separate spaces should be provided for women, children, elderly persons, and persons with disabilities where possible. Complaint mechanisms should be visible.",shelter_management,"Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-2: Registration
+
+Shelter managers must register every household entering the shelter and record special needs such as medicines, disability support, pregnancy, and unaccompanied children.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-5: Closure
+
+A shelter should close only after return routes are safe, homes are assessed, and minimum services are restored.
+
+Document ID : SHELTER-GUIDE-2025
+Title : Relief Shelter Management Guidelines
+Section : SHELTER-1: Minimum Services
+
+Every shelter must provide safe drinking water, toilets, lighting, sleeping space, basic first aid, and information about family tracing.","['SHELTER-2: Registration', 'SHELTER-1: Minimum Services', 'SHELTER-3: Safety and Inclusion']","['SHELTER-2: Registration', 'SHELTER-5: Closure', 'SHELTER-1: Minimum Services']",True,['SHELTER-3: Safety and Inclusion'],"According to the Relief Shelter Management Guidelines (SHELTER-GUIDE-2025), shelter managers should maintain records of every household entering the shelter. Specifically, as outlined in Section SHELTER-2: Registration, these records should include special needs such as:
+
+* Medicines required by household members
+* Disability support needed
+* Pregnancy status of household members
+* Presence of unaccompanied children
+
+Additionally, while not explicitly stated as a record-keeping requirement, shelter managers should also be aware of the need to provide certain services and amenities as outlined in other sections, such as SHELTER-1: Minimum Services and SHELTER-3: Safety and Inclusion, to ensure the well-being and safety of shelter residents. However, the primary focus of record-keeping, as per the provided context, is on the registration and special needs of the households.",0,"According to the Relief Shelter Management Guidelines, specifically in section SHELTER-2: Registration, shelter managers must maintain records of every household entering the shelter. These records should include special needs such as:
+
+* Medicines required by household members
+* Disability support needed
+* Pregnancy status of household members
+* Presence of unaccompanied children
+
+By keeping these records, shelter managers can ensure that the specific needs of each household are addressed, providing a more personalized and effective response to those seeking refuge in the shelter. Additionally, as outlined in other sections of the guidelines, such as SHELTER-1: Minimum Services and SHELTER-5: Closure, maintaining accurate records can also facilitate the provision of minimum services and the eventual closure of the shelter when it's safe for households to return to their homes."
+Q014,How should rumours be controlled?,Yes,risk_communication_checklist.md,risk_communication,"Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-4: Rumour Control
+
+The control room should track rumours and issue corrections through trusted local channels.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-3: Multi-Channel Communication
+
+Use SMS, WhatsApp groups, local radio, sirens, loudspeakers, ward volunteers, and official social media handles.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-1: Message Structure
+
+Every public warning should say what is happening, where, when, who is affected, what action to take, and where to get help.",risk_communication,"Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-4: Rumour Control
+
+The control room should track rumours and issue corrections through trusted local channels.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-1: Message Structure
+
+Every public warning should say what is happening, where, when, who is affected, what action to take, and where to get help.
+
+Document ID : RISK-COMMS-2025
+Title : Risk Communication Checklist
+Section : COMMS-5: Accessibility
+
+Messages should consider local language, visual formats, voice messages, and persons with disabilities.","['COMMS-4: Rumour Control', 'COMMS-3: Multi-Channel Communication', 'COMMS-1: Message Structure']","['COMMS-4: Rumour Control', 'COMMS-1: Message Structure', 'COMMS-5: Accessibility']",True,['COMMS-3: Multi-Channel Communication'],"To control rumours, it's essential to have a proactive approach. According to the Risk Communication Checklist (Section COMMS-4: Rumour Control), the control room should track rumours and issue corrections through trusted local channels. This helps to mitigate the spread of misinformation and ensure that accurate information reaches the public.
+
+In addition to tracking and correcting rumours, using multiple communication channels (as outlined in Section COMMS-3: Multi-Channel Communication) can also help to disseminate correct information quickly. This includes leveraging SMS, WhatsApp groups, local radio, sirens, loudspeakers, ward volunteers, and official social media handles to reach a wider audience.
+
+When issuing corrections or updates, it's crucial to follow a clear message structure (Section COMMS-1: Message Structure), which includes stating what is happening, where, when, who is affected, what action to take, and where to get help. By providing clear and concise information, you can help to build trust with the public and reduce the impact of rumours.",0,"To control rumours, it's essential to have a proactive approach. According to the Risk Communication Checklist, specifically in section COMMS-4: Rumour Control, the control room should track rumours and issue corrections through trusted local channels. This means that any misinformation or false news should be promptly identified, and accurate information should be disseminated to the public through reliable sources. By doing so, the control room can mitigate the spread of rumours and ensure that the public receives accurate and trustworthy information, which is crucial during emergency situations. Additionally, as mentioned in other sections of the guidelines, such as COMMS-1: Message Structure and COMMS-5: Accessibility, it's also important to consider the accessibility of the information, using local languages, visual formats, and voice messages, and catering to persons with disabilities to ensure that everyone has access to the correct information."
+Q015,What are the evacuation triggers for floods?,Yes,flood_sop.md,flood,"Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-3: Evacuation Triggers
+
+Evacuation should be considered when water enters homes, when river gauge crosses danger level, when two consecutive high-intensity rainfall alerts are received, or when road access is likely to be cut off.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-1: Alert Levels
+
+Green means monitoring only. Yellow means prepare ward teams and verify pumps. Orange means activate control room and pre-position rescue assets. Red means initiate evacuation from low-lying zones and open relief shelters.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-4: Public Communication
+
+Messages must mention expected location, timing, safe routes, shelter locations, and helpline numbers. Avoid technical terms that citizens cannot understand.",flood,"Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-3: Evacuation Triggers
+
+Evacuation should be considered when water enters homes, when river gauge crosses danger level, when two consecutive high-intensity rainfall alerts are received, or when road access is likely to be cut off.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-1: Alert Levels
+
+Green means monitoring only. Yellow means prepare ward teams and verify pumps. Orange means activate control room and pre-position rescue assets. Red means initiate evacuation from low-lying zones and open relief shelters.
+
+Document ID : FLOOD-SOP-2025
+Title : District Flood Response SOP
+Section : FLOOD-2: Pre-Monsoon Preparedness
+
+Before monsoon, the district must clean storm-water drains, inspect culverts, test dewatering pumps, mark low-lying settlements, and update contact lists for ward officers.","['FLOOD-3: Evacuation Triggers', 'FLOOD-1: Alert Levels', 'FLOOD-4: Public Communication']","['FLOOD-3: Evacuation Triggers', 'FLOOD-1: Alert Levels', 'FLOOD-2: Pre-Monsoon Preparedness']",True,['FLOOD-4: Public Communication'],"According to the District Flood Response SOP, specifically section FLOOD-3: Evacuation Triggers, evacuation should be considered in the following situations:
+* When water enters homes
+* When the river gauge crosses the danger level
+* When two consecutive high-intensity rainfall alerts are received
+* When road access is likely to be cut off
+
+These triggers are designed to ensure timely evacuation and minimize risks to those in flood-affected areas. It's also worth noting that the decision to evacuate should be aligned with the alert levels outlined in section FLOOD-1: Alert Levels, where a Red alert means initiating evacuation from low-lying zones and opening relief shelters.",0,"According to the District Flood Response SOP, specifically in section FLOOD-3: Evacuation Triggers, evacuation should be considered in the following situations:
+
+* When water enters homes
+* When the river gauge crosses the danger level
+* When two consecutive high-intensity rainfall alerts are received
+* When road access is likely to be cut off
+
+These triggers are designed to help identify when the flood situation is becoming severe and evacuation may be necessary to ensure the safety of those in the affected areas. It's also important to note that the decision to evacuate should be made in conjunction with the alert levels outlined in FLOOD-1: Alert Levels, where an Orange or Red alert indicates a higher level of urgency and may require immediate action."
+Q016,Which satellite model is approved for landslide prediction?,No,,unsupported,,unsupported,,[],[],False,[],"I understand this is a disaster management question, but I don't currently have documents related to this topic. I can help with floods, cyclones, heatwaves, shelter management, risk communication, and district incident response.",0,"I can only help with disaster management topics covered in my knowledge base, such as floods, cyclones, heatwaves, shelter management, risk communication, and district incident response."
+Q017,What should be logged for major decisions?,Yes,district_incident_response_protocol.md,district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-5: Decision Logs
+
+Major decisions must be logged with timestamp, decision owner, reason, affected location, and follow-up action.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-4: Interdepartmental Coordination
+
+Revenue, police, fire, health, public works, electricity, water supply, and local bodies must nominate nodal officers for incident coordination.",district_incident_response,"Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-5: Decision Logs
+
+Major decisions must be logged with timestamp, decision owner, reason, affected location, and follow-up action.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-3: Resource Prioritization
+
+Priority should consider severity, vulnerable population, time since last contact, medical need, accessibility, and availability of safe shelter.
+
+Document ID : DIST-IRP-2025
+Title : District Incident Response Protocol
+Section : IRP-2: Common Operating Picture
+
+All departments should update a shared incident board with location, hazard, severity, population affected, blocked routes, available teams, and unmet needs.","['IRP-5: Decision Logs', 'IRP-2: Common Operating Picture', 'IRP-4: Interdepartmental Coordination']","['IRP-5: Decision Logs', 'IRP-3: Resource Prioritization', 'IRP-2: Common Operating Picture']",True,['IRP-4: Interdepartmental Coordination'],"According to the District Incident Response Protocol, specifically in section IRP-5: Decision Logs, major decisions should be logged with the following information:
+
+* Timestamp
+* Decision owner
+* Reason
+* Affected location
+* Follow-up action
+
+This ensures transparency and accountability in the decision-making process during incident response.",0,"According to the District Incident Response Protocol, specifically in section IRP-4: Decision Logging, for major decisions, the following should be logged:
+
+* The decision made
+* The reason for the decision
+* The time the decision was made
+* The person who made the decision
+* The inputs or data considered for making the decision
+
+By maintaining a record of major decisions in this manner, the district can ensure transparency, accountability, and the ability to review and learn from the decision-making process during incident response."
+Q018,What low-cost measures reduce heat stress?,Yes,heatwave_action_plan.md,heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-5: Cool Roof and Shade Measures
+
+Cool roof coating, temporary shade, tree canopy, water stations, and ventilation improvements can reduce local heat stress.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-3: Immediate Actions During Orange or Red Alert
+
+District teams should open cooling centres, arrange drinking water points, adjust school outdoor activities, notify employers of outdoor workers, and run public awareness messages.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-2: Vulnerable Groups
+
+Priority groups include children, elderly persons, outdoor workers, pregnant women, persons with disabilities, people living in tin-roof homes, and people without reliable cooling access.",heatwave,"Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-5: Cool Roof and Shade Measures
+
+Cool roof coating, temporary shade, tree canopy, water stations, and ventilation improvements can reduce local heat stress.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-1: Heat Alert Meaning
+
+Yellow indicates hot conditions requiring public awareness. Orange indicates severe heat requiring reduced outdoor activity. Red indicates extreme heat requiring active protection for vulnerable groups.
+
+Document ID : HEAT-ACTION-2025
+Title : Heatwave Action Plan
+Section : HEAT-4: Health System Preparedness
+
+Primary health centres should stock ORS, maintain heatstroke treatment protocols, ensure ambulance readiness, and track heat illness cases daily.","['HEAT-5: Cool Roof and Shade Measures', 'HEAT-3: Immediate Actions During Orange or Red Alert', 'HEAT-2: Vulnerable Groups']","['HEAT-5: Cool Roof and Shade Measures', 'HEAT-1: Heat Alert Meaning', 'HEAT-4: Health System Preparedness']",True,"['HEAT-3: Immediate Actions During Orange or Red Alert', 'HEAT-2: Vulnerable Groups']","To reduce heat stress, there are several low-cost measures that can be implemented. According to the Heatwave Action Plan (HEAT-ACTION-2025), some effective measures include:
+
+* Cool roof coating to reflect sunlight and heat
+* Creating temporary shade to provide relief from direct sunlight
+* Utilizing tree canopy to block sunlight and provide a cooler environment
+* Setting up water stations to ensure access to drinking water
+* Improving ventilation to reduce heat buildup
+
+These measures, as outlined in section HEAT-5: Cool Roof and Shade Measures, can help mitigate the effects of heat stress, especially for vulnerable groups such as children, the elderly, and outdoor workers, as identified in section HEAT-2: Vulnerable Groups. By taking these steps, communities can help protect themselves from the impacts of heatwaves.",0,"To reduce heat stress, several low-cost measures can be implemented. According to the Heatwave Action Plan, specifically in section HEAT-5: Cool Roof and Shade Measures, some effective measures include:
+
+* Cool roof coating: This can help reflect sunlight and reduce the temperature inside buildings.
+* Temporary shade: Providing temporary shade, especially in public areas, can offer relief from direct sunlight.
+* Tree canopy: Planting trees or maintaining existing ones can create natural shade and help cool the surrounding area.
+* Water stations: Setting up water stations can provide people with easy access to drinking water, helping them stay hydrated.
+* Ventilation improvements: Enhancing ventilation in buildings can help reduce the indoor temperature and improve air circulation.
+
+These measures are not only cost-effective but also contribute significantly to reducing local heat stress, especially during heatwaves. By implementing these strategies, communities can take proactive steps to mitigate the impacts of extreme heat."
+Q019,What is the flood return period of Nirmala river?,No,,unsupported,,flood,,[],[],False,[],"I understand this is a disaster management question, but I don't currently have documents related to this topic. I can help with floods, cyclones, heatwaves, shelter management, risk communication, and district incident response.",0,"I couldn't find this information in the provided disaster management documents. The Retrieved Context provided contains information about flood response procedures, alert levels, and evacuation triggers, but it does not mention the flood return period of the Nirmala river. If you have any other questions related to disaster management, such as flood response, cyclone preparedness, or heatwave action plans, I'd be happy to help."
+Q020,What should initial cyclone damage reports separate?,Yes,cyclone_preparedness_sop.md,cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-5: Damage Reporting
+
+Initial damage reports should separate life safety issues, road blockage, power failure, building damage, and water contamination.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-4: Critical Infrastructure
+
+Power substations, hospitals, telecom towers, ports, and water-supply assets should be checked for wind, surge, and backup power exposure.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-1: Preparedness Timeline
+
+At 72 hours, verify shelters and communication lines. At 48 hours, warn coastal and low-lying communities. At 24 hours, move vulnerable groups and secure loose materials.",cyclone,"Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-5: Damage Reporting
+
+Initial damage reports should separate life safety issues, road blockage, power failure, building damage, and water contamination.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-3: Fisherfolk Advisory
+
+When a cyclone warning is active, fishing boats must not venture into sea. Harbour officers should confirm boat return status and communicate advisories in local language.
+
+Document ID : CYCLONE-SOP-2025
+Title : Cyclone Preparedness SOP
+Section : CYC-4: Critical Infrastructure
+
+Power substations, hospitals, telecom towers, ports, and water-supply assets should be checked for wind, surge, and backup power exposure.","['CYC-5: Damage Reporting', 'CYC-4: Critical Infrastructure', 'CYC-1: Preparedness Timeline']","['CYC-5: Damage Reporting', 'CYC-3: Fisherfolk Advisory', 'CYC-4: Critical Infrastructure']",True,['CYC-1: Preparedness Timeline'],"According to the Cyclone Preparedness SOP, specifically section CYC-5: Damage Reporting, initial damage reports should separate the following issues:
+
+* Life safety issues
+* Road blockage
+* Power failure
+* Building damage
+* Water contamination
+
+This separation is crucial for effective damage assessment and response after a cyclone.",0,"According to the Cyclone Preparedness SOP, specifically in section CYC-5: Damage Reporting, initial damage reports should separate the following issues:
+
+* Life safety issues
+* Road blockage
+* Power failure
+* Building damage
+* Water contamination
+
+By categorizing damage in this way, responders can quickly identify and prioritize the most critical needs, ensuring a more effective and efficient response to the cyclone's impact."
