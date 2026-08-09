@@ -436,24 +436,6 @@ The Docker image:
 5. Copies the application source code.
 6. Starts the Streamlit application.
 
-### Build the Docker Image
-
-```bash
-docker build -t disaster-rag .
-```
-
-### Run the Container
-
-```bash
-docker run --name disaster-rag-app -p 8501:8501 disaster-rag
-```
-
-The application will then be available at:
-
-```text
-http://localhost:8501
-```
-
 ### Docker Architecture
 
 ```text
