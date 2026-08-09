@@ -213,6 +213,47 @@ The application also supports multiple conversations through the Streamlit inter
 
 ---
 
+# 💡 Design Decisions
+
+### Why topic classification?
+
+Searching the entire knowledge base can return semantically similar but contextually incorrect documents.
+
+Topic classification provides an additional retrieval constraint.
+
+### Why reranking?
+
+Vector similarity provides an efficient first-stage retrieval mechanism, while the cross-encoder provides a more precise query-document relevance score.
+
+This creates a two-stage retrieval pipeline:
+
+```text
+Fast Retrieval → Precise Reranking
+```
+
+### Why separate LLMs?
+
+The smaller Llama 3.1 8B model handles classification/routing, while the larger Llama 3.3 70B model handles final answer generation.
+
+This separates:
+
+```text
+Routing
+   ↓
+Retrieval
+   ↓
+Generation
+```
+
+rather than using the largest model for every stage.
+
+### Why grounded generation?
+
+The application is intended for domain-specific disaster-management information. Restricting generation to retrieved knowledge-base content helps reduce unsupported answers.
+
+
+---
+
 # 📚 Knowledge Base
 
 The knowledge base contains structured disaster-management guidelines represented as Markdown documents.
