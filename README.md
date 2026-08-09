@@ -353,27 +353,76 @@ The evaluation specifically tested whether the system could retrieve the correct
 
 ---
 
+# 🧪 Evaluation
+
+The RAG pipeline was evaluated on a **20-question test set** covering supported disaster-management topics as well as unsupported queries.
+
+The evaluation was performed at multiple stages of the pipeline:
+
+* Topic classification
+* Document retrieval
+* Document reranking
+* Final answer generation
+* End-to-end pipeline correctness and hallucination
+
 ## 📊 Evaluation Results
 
-> **Replace the values below with the final numbers from the evaluation notebook/results.**
+| Component                | Metric             |          Result |
+| ------------------------ | ------------------ | --------------: |
+| **Topic Classification** | Accuracy           | **90% (18/20)** |
+| **Retrieval**            | Precision@3        |         **66%** |
+| **Retrieval**            | Recall@3           |         **66%** |
+| **Reranking**            | Top-1 Accuracy     |         **93%** |
+| **Final Answer**         | Hallucination Rate |          **0%** |
+| **Final Answer**         | Faithfulness       |        **100%** |
+| **End-to-End Pipeline**  | Answer Correctness | **95% (19/20)** |
+| **End-to-End Pipeline**  | Hallucination Rate |  **10% (2/20)** |
 
-| Metric                        |  Result |
-| ----------------------------- | ------: |
-| Evaluation Questions          |  **20** |
-| Answer Correctness            | **XX%** |
-| Hallucination Rate            | **XX%** |
-| Topic Classification Accuracy | **XX%** |
-| Retrieval Success Rate        | **XX%** |
+### 🔍 Topic Classification
 
-### Evaluation observations
+The topic classifier correctly identified **18 out of 20 queries**, achieving **90% accuracy**.
 
-The evaluation highlighted an important property of the architecture:
+The two incorrect predictions were queries belonging to the **unsupported** category. Despite the classification errors, the final responses for those queries were still considered correct.
 
-**Topic classification is a critical upstream component.**
+### 🔎 Retrieval
 
-If the query is incorrectly classified, the topic-specific retrieval stage may search the wrong document collection, causing the downstream answer to be incorrect even when the correct information exists in the knowledge base.
+The retrieval stage achieved:
 
-This motivated the use of a dedicated classification stage and topic-specific retrieval rather than performing unrestricted vector search across all documents.
+* **Precision@3: 66%**
+* **Recall@3: 66%**
+
+The evaluation used the top 3 retrieved documents after the topic-filtered retrieval process.
+
+### 📈 Reranking
+
+The MS-MARCO cross-encoder reranker achieved a **93% Top-1 accuracy**, demonstrating that the reranking stage was generally successful at placing the most relevant document first.
+
+### 🛡️ Final Answer Evaluation
+
+When evaluating the generated answers independently, the system achieved:
+
+* **0% hallucination rate**
+* **100% faithfulness**
+* **0/20 hallucinated answers**
+
+This evaluation manually labelled each answer for hallucination, with all 20 answers marked as non-hallucinatory.
+
+### 🚀 Complete Pipeline Evaluation
+
+The complete workflow was evaluated by running all 20 questions through the actual `DisasterChatbot` pipeline.
+
+The final end-to-end results were:
+
+**Answer Correctness: 95% (19/20)**
+**Hallucination Rate: 10% (2/20)**
+
+The two hallucinated responses contained a small amount of additional information beyond the provided documents.
+
+### 📌 Key Observation
+
+The evaluation showed that **upstream topic classification is an important dependency of the retrieval pipeline**. An incorrect topic can cause the system to retrieve from the wrong document group, affecting downstream answer generation.
+
+At the same time, the evaluation demonstrated strong end-to-end performance, with **95% answer correctness across the 20-question test set**.
 
 ---
 
