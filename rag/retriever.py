@@ -1,6 +1,9 @@
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from sentence_transformers import CrossEncoder
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 #load the model 
 embedding_model = HuggingFaceEmbeddings(
@@ -8,7 +11,7 @@ embedding_model = HuggingFaceEmbeddings(
 )
 
 #load the reranker
-reranker = CrossEncoder(model_name_or_path = "C:/Users/atish/OneDrive/Desktop/Resilience_Project/models/ms-marco-MiniLM-L-6-v2")
+reranker = CrossEncoder(model_name_or_path = str(BASE_DIR / "models" / "ms-marco-MiniLM-L-6-v2"))
 
 #load the vector store 
 vector_store = Chroma(
