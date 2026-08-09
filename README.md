@@ -6,6 +6,9 @@ The system combines **LLM-based intent/topic classification, topic-filtered vect
 
 It is built with **Python, LangChain, ChromaDB, Sentence Transformers, Groq-hosted Llama models, Streamlit, and Docker**.
 
+⭐ Project Links
+* **Live Demo:** *Coming soon*
+
 ---
 
 ## 📌 Project Overview
@@ -525,8 +528,3 @@ Potential improvements include:
 Built as an end-to-end project exploring **Retrieval-Augmented Generation, LLM orchestration, semantic retrieval, reranking, evaluation, and deployment**.
 
 ---
-
-## ⭐ Project Links
-
-* **GitHub:** https://github.com/ATISH693/Disaster-Management-RAG
-* **Live Demo:** *Coming soon*
