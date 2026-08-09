@@ -329,28 +329,6 @@ state that the information could not be found.
 ```
 
 This is particularly important for disaster-management information where unsupported recommendations can be problematic.
-
----
-
-# 🧪 Evaluation
-
-The system was evaluated using a manually constructed dataset of **20 questions** covering the supported disaster-management topics.
-
-The evaluation considered both the retrieval/generation pipeline and the classification stage.
-
-## Evaluation Dataset
-
-Each evaluation sample contains information such as:
-
-* User question
-* Expected topic
-* Whether the answer exists in the documents
-* Relevant document
-* Generated answer
-* Evaluation outcome
-
-The evaluation specifically tested whether the system could retrieve the correct knowledge-base information and generate answers grounded in that information.
-
 ---
 
 # 🧪 Evaluation
