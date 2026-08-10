@@ -6,9 +6,6 @@ The system combines **LLM-based intent/topic classification, topic-filtered vect
 
 It is built with **Python, LangChain, ChromaDB, Sentence Transformers, Groq-hosted Llama models, Streamlit, and Docker**.
 
-⭐ Project Links
-* **Live Demo:** *Coming soon*
-
 ---
 
 ## 📌 Project Overview
