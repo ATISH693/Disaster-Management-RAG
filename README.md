@@ -6,6 +6,7 @@ The system combines **LLM-based intent/topic classification, topic-filtered vect
 
 It is built with **Python, LangChain, ChromaDB, Sentence Transformers, Groq-hosted Llama models, Streamlit, and Docker**.
 
+( Once the App Runs, Please wait for 30sec as the model are loading, once loaded you won't have latency issues).
 ---
 
 ## 📌 Project Overview
